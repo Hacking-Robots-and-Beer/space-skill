@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Space – Astronomy Data",
+        "description": "Enter your observer coordinates to get ISS, moon, aurora, and planet data.",
+        "data": {
+          "lat": "Latitude",
+          "lon": "Longitude"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to the astronomy API. Check your coordinates and internet connection.",
+      "unknown": "An unexpected error occurred."
+    },
+    "abort": {
+      "already_configured": "This location is already configured."
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "domain": "space",
+  "name": "Space",
+  "version": "1.0.0",
+  "config_flow": true,
+  "documentation": "https://github.com/Hacking-Robots-and-Beer/space-skill",
+  "requirements": ["aiohttp>=3.9.0"],
+  "dependencies": [],
+  "codeowners": [],
+  "iot_class": "cloud_polling"
+}
